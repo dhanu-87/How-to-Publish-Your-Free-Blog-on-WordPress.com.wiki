@@ -1,24 +1,26 @@
-                                            # HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
+                                           # HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
 
 ##   1. Search on Google as www.wordpress.com
-![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
+  ![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
 
 ## 2.After searching, the following page will display:
-![WordPress.com page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_222518%5B1%5D.png)
+   ![WordPress.com page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_222518%5B1%5D.png)
 
-##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for login put your 
-1. **Email- ID **
-1. **User name**
-1. **Password**
+ ##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
+   1. **Email- ID **
+   1. **User name**
+   1. **Password**
 
-And click on 'Create your account.'
-   ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
+## And click on 'Create your account.'
+      ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
 
-## 4. Create a domain and select a 'Free' plan:
-![Create domain and select a free plan](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_182043%5B1%5D.png)
+  ## 4. Create a free domain and select a 'Free' plan:
+   ![Create domain and select a free plan](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_182043%5B1%5D.png)
 
-5. Click on 'Continue with your free site'
+  ## 5. Click on 'Continue with your free site'
+   ![Continue with your new site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_161233%5B1%5D.png)
 
+ ## 6. Click on 'START' to give a name to your site:
 
 
 
