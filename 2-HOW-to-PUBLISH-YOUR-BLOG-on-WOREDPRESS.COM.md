@@ -14,6 +14,8 @@
 And click on 'Create your account.'
    ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
 
-## 4. Choose a Domain and click on 'Free' option :
+## Create a domain and select a 'Free' plan:
+
+
 
 
