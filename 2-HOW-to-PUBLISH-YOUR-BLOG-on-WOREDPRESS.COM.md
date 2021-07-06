@@ -42,7 +42,11 @@
 ## 12.Again click on 'Add a new page'- Select any page from the Service section to create a Service Page and click on Publish. 
 ![Service page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_155121%5B1%5D.png)
 
-## 13. Same procedure: Add a new page - Select any Portfolio page from a portfolio section to create a Portfolio Page:
+## 13. Same procedure: Add new page - Select any Portfolio page from a portfolio section to create a Portfolio Page:
+![Portfolio page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163053%5B1%5D.png)
+
+## 14. Add a new page - Select any page from the blog section to create a Blog Page:
+ 
  
 
 
