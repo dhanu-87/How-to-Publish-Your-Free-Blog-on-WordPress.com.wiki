@@ -42,16 +42,26 @@
 ## 12.Again click on 'Add a new page'- Select any page from the Service section to create a Service Page and click on Publish. 
 ![Service page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_155121%5B1%5D.png)
 
-## 13. Same procedure: Add new page - Select any Portfolio page from a portfolio section to create a Portfolio Page:
+## 13. Same procedure: Add a new page - Select any Portfolio page from a portfolio section to create a Portfolio Page and click on publish:
 ![Portfolio page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163053%5B1%5D.png)
 
-## 14. Add a new page - Select any page from the blog section to create a Blog Page:
+## 14. Add a new page - Select any page from the blog section to create a Blog Page and publish:
 ![Blog page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
 
-## 15. Add a new page - Select any page from the contact section to create a Contact Page:
+## 15. Add a new page - Select any page from the contact section to create a Contact Page and click on publish:
 ![contact Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
 
-## 16. Add a new page - Select any page from the home page section to create a Home page:
+## 16. Add a new page - Select any page from the home page section to create a Home page and click on publish:
+![Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163354%5B1%5D.png)
+
+## After creating all pages move on to the WordPress logo which is left side of the page. You'll see the following page on which all pages are displayed. 
+ 
+
+
+
+
+
+
 
 
  
