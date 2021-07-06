@@ -65,6 +65,10 @@
 ![customized page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_175744%5B1%5D.png)
 
 ## 20. Go to Email and 'Clik here to confirm now'
+![Confirm Email ID](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182356%5B1%5D.png)
+
+## 21. After confirming the email id 'My Home' page will appear:
+
 
 
 
