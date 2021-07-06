@@ -114,7 +114,21 @@
 
 ## 6. A setting section has two types of settings:
          
-     ### 1) Block: Here you can change the color or background color of your page.
+     ### 1) Block: Here you can have 1.Color setting: Here you can change the color and background color of your post page.
+                                     2. AMP setting
+![Block ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_083020%5B1%5D.png)
+
+    ### 2) Document: This setting is of an entire page. Here you can set:
+                                                                         1.Your post as Public or Private
+                                                                         2.Your password            
+                                                                         3. Use tags
+                                                                         4. Featured images
+                                                                         5. Discussion
+                                                                         6. Permalinks
+                                                                         7. And Excerpt etc.
+
+
+
 
 
 
