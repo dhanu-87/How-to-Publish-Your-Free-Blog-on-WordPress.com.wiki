@@ -36,11 +36,14 @@
 ![Add new page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151608%5B1%5D.png)
 
 ## 11. Select any premade layout from the About section and click on publish to create the About page.
-###     Note : You can create your own layout too.
+###     Note: You can create your own layout too.
 ![About page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151726%5B1%5D.png)
 
 ## 12.Again click on 'Add a new page'- Select any page from the Service section to create a Service Page and click on Publish. 
+![Service page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_155121%5B1%5D.png)
 
+## 13. Same procedure: Add a new page - Select any Portfolio page from a portfolio section to create a Portfolio Page:
+ 
 
 
 
