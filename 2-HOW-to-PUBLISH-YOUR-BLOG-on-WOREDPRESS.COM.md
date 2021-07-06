@@ -46,6 +46,10 @@
 ![Portfolio page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163053%5B1%5D.png)
 
 ## 14. Add a new page - Select any page from the blog section to create a Blog Page:
+![Blog page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
+
+## 15. Add a new page - Select any page from the contact section to create a Contact Page:
+
  
  
 
