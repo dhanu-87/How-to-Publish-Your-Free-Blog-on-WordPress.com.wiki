@@ -30,6 +30,10 @@
 ![Create a site menu](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_145143%5B1%5D.png)
 
 ## 9. To create pages, Go to the menu bar- click on site- page
+![Menu-site-page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_145322%5B1%5D.png)
+
+## 10. Add new page
+
 
 
 
