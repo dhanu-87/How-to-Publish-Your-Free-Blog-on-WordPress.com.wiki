@@ -109,7 +109,17 @@
 ## 4.Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
 ![Readymade Layouts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233045%5B1%5D.png)
 
-## 4. on the same page 'Two layout patterns' are also available.
+## 5. on the same page 'Two patterns of layout' are also available.
+![Two patterns layout](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233111%5B1%5D.png)
+
+## 6. A setting section has two types of settings:
+         
+     ### 1) Block: Here you can change the color or background color of your page.
+
+
+
+
+
 
 
 
