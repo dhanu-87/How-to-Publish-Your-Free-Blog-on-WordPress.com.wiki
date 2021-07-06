@@ -83,6 +83,11 @@
 ![Skip Purchase](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192555%5B1%5D.png)
 
 ## 26. 'Pick a plan' will display. Click on 'Continue with the free site' as it a free account :
+![Continue with a free site.](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192620%5B1%5D.png)
+
+## 27. once you click on the above option you will see the page 'Your site has been launched.'
+
+
 
 
 
