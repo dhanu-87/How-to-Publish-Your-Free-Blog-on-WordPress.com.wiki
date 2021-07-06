@@ -80,6 +80,10 @@
 ![Launch site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192441%5B1%5D.png)
 
 ## 25. Then 'Give your site an address' page will open. Don't enter an address that is already given. Just click on 'Skip Purchase.'
+![Skip Purchase](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192555%5B1%5D.png)
+
+## 26. 'Pick a plan' will display. Click on 'Continue with the free site' as it a free account :
+
 
 
 
