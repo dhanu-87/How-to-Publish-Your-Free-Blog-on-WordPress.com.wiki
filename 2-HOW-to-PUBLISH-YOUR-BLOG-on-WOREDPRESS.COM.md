@@ -100,6 +100,9 @@
 ## 1. Go on Dashboard- click on Posts:
 ![Posts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232043%5B1%5D.png)
 
+## 2.When you click on 'Add a new post', a blank page will appear.
+
+
 
 
 
