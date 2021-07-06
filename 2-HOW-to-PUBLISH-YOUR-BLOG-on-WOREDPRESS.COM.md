@@ -51,14 +51,17 @@
 ## 15. Add a new page - Select any page from the contact section to create a Contact Page and click on publish:
 ![contact Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
 
-## 16. Add a new page - Select any page from the home page section to create a Home page and click on publish:
+## 16. Add a new page - Select any page from the home page section to create a Home page and click on publish. You can default home page too.
 ![Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163354%5B1%5D.png)
 
-## After creating all pages move on to the WordPress logo which is left side of the page. You'll see the following page on which all pages are displayed. 
+## 17 After creating all pages move on to the WordPress logo which is left side of the page. You'll see the following page on which all pages are displayed. 
 
 ![Displaying menus](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_173952%5B1%5D.png)
 
-## To create and arrange menus click on Design - Customize in the menu bar : 
+## 18. To arrange menus click on Page - Design - Customize in the menu bar : 
+![Design- customize](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_174228%5B1%5D.png)
+
+## 19. After clicking on customizing, the following page will display:
 
  
 
