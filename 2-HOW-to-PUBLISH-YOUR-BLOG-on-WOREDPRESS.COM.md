@@ -104,6 +104,9 @@
 ![Blank page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232704%5B1%5D.png)
 
 ## 3. Add the title of your blog here:
+![Title of Blog ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232939%5B1%5D.png)
+
+## Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
 
 
 
