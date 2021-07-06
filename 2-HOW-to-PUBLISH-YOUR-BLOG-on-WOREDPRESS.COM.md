@@ -61,7 +61,12 @@
 ## 18. To arrange menus click on Page - Design - Customize in the menu bar : 
 ![Design- customize](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_174228%5B1%5D.png)
 
-## 19. After clicking on customizing, the following page will display:
+## 19. After clicking on customizing, the following page will display and it'll ask you to verify your Email ID before launching a site. So click on 'Resend Verification Email 
+![customized page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_175744%5B1%5D.png)
+
+## 20. Go to Email and 'Clik here to confirm now'
+
+
 
  
 
