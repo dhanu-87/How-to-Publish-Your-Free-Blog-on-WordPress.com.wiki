@@ -1,12 +1,15 @@
                                            # HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
 
-##   1. Search on Google as www.wordpress.com
+
+## HOW to CREATE AN ACCOUNT ON WORDPRESS.COM(Step-by-step guide):
+
+##  1. Search on Google as www.wordpress.com
   ![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
 
 ## 2.After searching, the following page will display:
    ![WordPress.com page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_222518%5B1%5D.png)
 
- ##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
+##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
    1. **Email- ID **
    1. **User name**
    1. **Password**
@@ -19,7 +22,7 @@
 
   ## 5. Click on 'Continue with your free site'
    ![Continue with your new site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_161233%5B1%5D.png)
-## 
+
  ## 6. Click on 'START' to give a name to your site:
 ![Site set up page/ suggest your site a name](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002203.png)
 
@@ -87,7 +90,16 @@
 
 ## 27. once you click on the above option you will see the pages 'Your site has been launched.'
 ![Site launch processing page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223336%5B1%5D.png)
+
 ![You launched your site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223348%5B1%5D.png)
+
+ 
+ ##  How to CREAT A BLOG ON WORDPRESS.COM(Step-by-step guide):
+
+
+## 1. Go on Dashboard- click on Posts:
+
+
 
 
 
