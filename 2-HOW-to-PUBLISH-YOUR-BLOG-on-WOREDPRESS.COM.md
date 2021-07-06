@@ -55,6 +55,11 @@
 ![Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163354%5B1%5D.png)
 
 ## After creating all pages move on to the WordPress logo which is left side of the page. You'll see the following page on which all pages are displayed. 
+
+![Displaying menus](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_173952%5B1%5D.png)
+
+## To create and arrange menus click on Design - Customize in the menu bar : 
+
  
 
 
