@@ -70,10 +70,11 @@
 ## 21. After confirming the email id 'My Home' page will appear:
 ![My Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182606%5B1%5D.png)
 
-## 22. But before that refresh the page 'Customizer- ECT WordPress Demo' which is displaying on the search bar and you can see the following page. This page will ask you to launch your website.
+## 22. But before that refresh the page 'Customizer- ECT WordPress Demo' which is displaying on the search bar and you can see the following page. This page will ask you to launch your website; so click on 'Launch site'
 ![Page after refreshing](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182706%5B1%5D.png)
 
-## 23. Click on 'Launch' and your website will be launched:
+## 23. OR you can go on the Previous 'MY Home' page and launch your website.
+ 
 
 
 
