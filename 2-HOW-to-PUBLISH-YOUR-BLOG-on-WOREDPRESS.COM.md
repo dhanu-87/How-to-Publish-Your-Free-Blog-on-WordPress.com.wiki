@@ -68,6 +68,9 @@
 ![Confirm Email ID](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182356%5B1%5D.png)
 
 ## 21. After confirming the email id 'My Home' page will appear:
+![My Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182606%5B1%5D.png)
+
+## 22. But before that refresh the page 'Customizer- ECT WordPress Demo'which is displaying on the search bar and you can see the following page:
 
 
 
