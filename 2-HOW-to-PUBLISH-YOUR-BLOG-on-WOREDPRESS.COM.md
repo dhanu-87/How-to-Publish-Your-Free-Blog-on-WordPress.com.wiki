@@ -24,6 +24,10 @@
 ![Site set up page/ suggest your site a name](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002203.png)
 
 ## 7. Suggest a title to the site,- 'Click on, continue'-Save setting- Return to the checklist
+![Return to checklist ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002312.png)
+
+## Create a site menu 
+
 
 
 
