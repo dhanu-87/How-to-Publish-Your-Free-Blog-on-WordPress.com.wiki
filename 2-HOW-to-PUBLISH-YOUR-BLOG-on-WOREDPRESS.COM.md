@@ -87,6 +87,7 @@
 
 ## 27. once you click on the above option you will see the pages 'Your site has been launched.'
 ![Site launch processing page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223336%5B1%5D.png)
+![You launched your site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223348%5B1%5D.png)
 
 
 
