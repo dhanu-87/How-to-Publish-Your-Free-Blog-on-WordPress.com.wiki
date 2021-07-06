@@ -74,6 +74,9 @@
 ![Page after refreshing](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182706%5B1%5D.png)
 
 ## 23. OR you can go on the Previous 'MY Home' page and launch your website.
+![My Home- Launch your site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192400%5B1%5D.png)
+
+## 24.
  
 
 
