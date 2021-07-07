@@ -182,7 +182,7 @@
 ### **b) Media library**
 ### **c) Insert from URL**
 
-### **Here you cann't upload video from above both options, because this is not paid site. So, go on YOUTUBE, insert URL, and upload a video:**
+### **Here you can't upload video from above both options, because this is not paid site. So, go on YOUTUBE, insert URL, and upload a video:**
 ![Video option](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194252%5B1%5D.png)
 
 ### Insert video from Youtube
@@ -192,6 +192,11 @@
 ![Insert URL](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194353%5B1%5D.png)
 
 ### Video has been uploaded 
+![Uploaded video](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194409%5B1%5D.png)
+
+### After composing, editing, and proofreading you can publish your post in the following way:
+
+
 
 
 
