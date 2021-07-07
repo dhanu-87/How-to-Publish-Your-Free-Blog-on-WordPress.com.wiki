@@ -7,7 +7,6 @@
   ![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
 
 ## 2.After searching, the following page will display:
-   ![WordPress.com page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_222518%5B1%5D.png)
 
 ##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
    1. **Email- ID **
@@ -196,6 +195,8 @@
 
 ### After composing, editing, and proofreading you can publish your post in the following way:
 ![publish](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_234758%5B1%5D.png)
+
+## NOW YOU PUBLISHED YOUR POST.
 
 
 
