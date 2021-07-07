@@ -167,6 +167,11 @@
 
 ## 12. How import and export content/
 ## Go on Dashboard- Tools- Import 
+![Import/ export content image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_185836%5B1%5D.png)
+
+## 13. How to add an image to a blog?
+## Click on the plus (+) sign to the left side -go on the image option - click on upload:
+  
 
 
 
