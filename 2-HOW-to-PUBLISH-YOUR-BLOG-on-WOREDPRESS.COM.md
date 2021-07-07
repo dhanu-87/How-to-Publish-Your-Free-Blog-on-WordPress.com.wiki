@@ -97,7 +97,7 @@
  ##  How to CREAT A BLOG ON WORDPRESS.COM(Step-by-step guide):
 
 
-## 1. Go on Dashboard- click on Posts:
+## 1. Go to Dashboard- click on Posts:
 ![Posts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232043%5B1%5D.png)
 
 ## 2.When you click on 'Add a new post', a blank page will appear as 'Add Title.'
@@ -106,10 +106,18 @@
 ## 3. Add the title of your blog here:
 ![Title of Blog ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232939%5B1%5D.png)
 
-## 4.Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
+## 4. On the blank page Plus sign(+) will appear. Click on that + sign and you'll get:
+                                                                                    * Paragraph
+                                                                                    * Page break
+                                                                                    * Gallery
+                                                                                    * Images
+                                                                                    * Audio etc.
+                                                                                                                                         
+
+## Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
 ![Readymade Layouts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233045%5B1%5D.png)
 
-## 5. on the same page 'Two patterns of layout' are also available.
+##  on the same page 'Two patterns of layout' are also available.
 ![Two patterns layout](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233111%5B1%5D.png)
 
 ## 6. A setting section has two types of settings:
