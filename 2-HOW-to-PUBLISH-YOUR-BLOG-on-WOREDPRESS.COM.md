@@ -112,6 +112,7 @@
                                                                                     * Gallery
                                                                                     * Images
                                                                                     * Audio etc.
+
                                                                                                                                          
 
 ## Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
