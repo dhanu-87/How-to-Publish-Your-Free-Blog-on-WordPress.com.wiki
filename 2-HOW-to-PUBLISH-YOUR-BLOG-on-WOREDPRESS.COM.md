@@ -159,6 +159,10 @@
 ![Type something here](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232704%5B1%5D.png)
 
 ## 10. OR you have a Classical Editor too. Simply go on Formating and use the Classic Editor:
+![Classic Editor](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_181738%5B1%5D.png)
+
+## 11. How to choose design?
+## Go to My Site - Desing - Themes ( Here you'll have different themes):
 
 
 
