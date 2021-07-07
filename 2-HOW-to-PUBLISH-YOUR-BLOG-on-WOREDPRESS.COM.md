@@ -106,12 +106,13 @@
 ## 3. Add the title of your blog here:
 ![Title of Blog ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232939%5B1%5D.png)
 
-## 4. On the blank page Plus sign(+) will appear. Click on that + sign and you'll get:
-                                                                                    * Paragraph
-                                                                                    * Page break
-                                                                                    * Gallery
-                                                                                    * Images
-                                                                                    * Audio etc.
+##  4. On the blank page Plus sign(+) will appear. Click on that + sign and you'll get:
+###                                                                                     * Paragraph
+###                                                                                     * Page break
+###                                                                                     * Gallery
+###                                                                                     * Images
+###                                                                                     * Audio etc.
+![Plus sing logo](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_152153%5B1%5D.png)
 
                                                                                                                                          
 
