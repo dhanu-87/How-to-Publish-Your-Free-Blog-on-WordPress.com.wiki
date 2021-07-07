@@ -155,7 +155,7 @@
 
 ![Document](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_155259%5B1%5D.png)
 
-## 9. 
+## 9. If you want to edit  or type something on the blank page, automatically cursor will appear: 
 
 
 
