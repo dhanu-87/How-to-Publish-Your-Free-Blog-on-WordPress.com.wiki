@@ -125,10 +125,7 @@
 ### **6. Youtube**
 ### **7. Facebook**
 ### **8. Twitter etc.**
-
- 
-
-                                                                                                                                         
+![Page description](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_170400%5B1%5D.png)
 
 ## 6. The right side of the title page in the setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
 ![Readymade Layouts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233045%5B1%5D.png)
@@ -157,6 +154,8 @@
 ###  **7. And Excerpt etc**
 
 ![Document](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_155259%5B1%5D.png)
+
+## 9. 
 
 
 
