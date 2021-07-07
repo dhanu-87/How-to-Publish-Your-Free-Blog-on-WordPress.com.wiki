@@ -1,4 +1,4 @@
-                                           # HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
+                                #  HOW to CREATE WEBSITE ON WORDPRESS.COM AND HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
 
 
 ## HOW to CREATE AN ACCOUNT ON WORDPRESS.COM(Step-by-step guide):
