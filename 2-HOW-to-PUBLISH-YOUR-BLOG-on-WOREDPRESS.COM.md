@@ -189,6 +189,10 @@
 ![Video from Youtube](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194329%5B2%5D.png)
 
 ### Paste the link in URL box
+![Insert URL](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194353%5B1%5D.png)
+
+### Video has been uploaded 
+
 
 
 
