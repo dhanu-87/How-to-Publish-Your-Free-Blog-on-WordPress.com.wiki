@@ -7,11 +7,13 @@
   ![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
 
 ## 2.After searching, the following page will display:
+![Displying page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(4).png)
 
 ##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
-   1. **Email- ID **
-   1. **User name**
-   1. **Password**
+
+### **1. Email- ID**
+### **2. User name**
+### **3. Password**
 
 ## And click on 'Create your account.'
       ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
