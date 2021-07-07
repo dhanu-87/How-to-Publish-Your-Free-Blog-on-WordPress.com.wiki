@@ -195,6 +195,7 @@
 ![Uploaded video](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194409%5B1%5D.png)
 
 ### After composing, editing, and proofreading you can publish your post in the following way:
+![publish](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_234758%5B1%5D.png)
 
 
 
