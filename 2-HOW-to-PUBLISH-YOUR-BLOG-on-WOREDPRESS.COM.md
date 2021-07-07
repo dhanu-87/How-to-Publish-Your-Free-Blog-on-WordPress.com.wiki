@@ -170,7 +170,13 @@
 ![Import/ export content image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_185836%5B1%5D.png)
 
 ## 13. How to add an image to a blog?
-## Click on the plus (+) sign to the left side -go on the image option - click on upload:
+## 1) Click on the plus (+) sign to the left side -go on the image option - click on upload - gallery:
+![Upload an image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_191020%5B1%5D.png)
+
+## 2) Choose an image you want to upload and it will be uploaded: 
+
+
+
   
 
 
