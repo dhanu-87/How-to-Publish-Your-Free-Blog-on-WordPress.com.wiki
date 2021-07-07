@@ -156,6 +156,9 @@
 ![Document](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_155259%5B1%5D.png)
 
 ## 9. If you want to edit  or type something on the blank page, automatically cursor will appear: 
+![Type something here](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232704%5B1%5D.png)
+
+## 10. OR you have a Classical Editor too. Simply go on Formating and use the Classic Editor:
 
 
 
