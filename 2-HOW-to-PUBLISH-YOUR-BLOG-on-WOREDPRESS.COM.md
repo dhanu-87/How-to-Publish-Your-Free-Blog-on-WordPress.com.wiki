@@ -178,14 +178,18 @@
 
 ## 14. How to upload a video to a blog?
 ## 1) Go to the plus (+) - click on the video - there are three option:
-    ### **a) Upload**
-    ### **b) Media library**
-    ### **c) Insert from URL**
-### **Here you cannot upload video from above both options, because this is not paid site. So, go on YOUTUBE, insert URL, and upload a video:**
+### **a) Upload**
+### **b) Media library**
+### **c) Insert from URL**
+
+### **Here you cann't upload video from above both options, because this is not paid site. So, go on YOUTUBE, insert URL, and upload a video:**
 ![Video option](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194252%5B1%5D.png)
 
 ### Insert video from Youtube
-![Video from Youtube](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194252%5B1%5D.png)
+![Video from Youtube](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_194329%5B2%5D.png)
+
+### Paste the link in URL box
+
 
 
 
