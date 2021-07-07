@@ -161,8 +161,12 @@
 ## 10. OR you have a Classical Editor too. Simply go on Formating and use the Classic Editor:
 ![Classic Editor](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_181738%5B1%5D.png)
 
-## 11. How to choose design?
+## 11. How to add design or themes?
 ## Go to My Site - Desing - Themes ( Here you'll have different themes):
+![Design-Themes](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_184613%5B1%5D.png)
+
+## 12. How import and export content/
+## Go on Dashboard- Tools- Import 
 
 
 
