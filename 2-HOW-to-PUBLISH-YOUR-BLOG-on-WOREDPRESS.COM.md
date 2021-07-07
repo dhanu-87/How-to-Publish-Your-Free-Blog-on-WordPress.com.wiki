@@ -114,29 +114,51 @@
 ###                                                                                     * Audio etc.
 ![Plus sing logo](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_152153%5B1%5D.png)
 
+## 5. On the left side of the page another Plus sign (+) in blue color is the description of the blog:
+ 
+## Along with the above facilities here you will get more features like:
+### **1. Formating**
+### **2. Layout elements**
+### **3. Widgets**
+### **4. Embeds**
+### **5. Video**
+### **6. Youtube**
+### **7. Facebook**
+### **8. Twitter etc.**
+
+ 
+
                                                                                                                                          
 
-## Right side of the title page in setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
+## 6. The right side of the title page in the setting option - Layout section has 'Premade Layouts' or 'Blog Patterns'. You can use any readymade layout instead of a blank page.  
 ![Readymade Layouts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233045%5B1%5D.png)
 
-##  on the same page 'Two patterns of layout' are also available.
+## 7. On the same page 'Two patterns of layout' are also available.
 ![Two patterns layout](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_233111%5B1%5D.png)
 
-## 6. A setting section has two types of settings:
+## 8. A setting section has two types of settings:
          
-     ### 1) Block: Here you can have 1.Color setting: Here you can change the color and background color of your post page.
-                                     2. AMP setting
+##   1) Block:
+##            Here you can have:
+### **1. Color setting:**
+###                                                    **Here you can change the color and background color of your post page.**
+
+###                                    **2. AMP setting**
 ![Block ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_083020%5B1%5D.png)
 
-    ### 2) Document: This setting is of an entire page. Here you can set:
-                                                                         1.Your post as Public or Private
-                                                                         2.Your password            
-                                                                         3. Use tags
-                                                                         4. Featured images
-                                                                         5. Discussion
-                                                                         6. Permalinks
-                                                                         7. And Excerpt etc.
+##  2) Document: This setting is of an entire page. 
+## Here you can set: 
+### **1. Your post as Private or Public**
+###  **2. Your password**
+###  **3. Use the tag**
+###  **4. Featured images**
+###  **5. Discussion**
+### **6. Permalinks**                                                                     
+###  **7. And Excerpt etc**
+
 ![Document](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_155259%5B1%5D.png)
+
+
 
 
 
