@@ -1,4 +1,24 @@
-# ** HOW to CREATE WEBSITE ON WORDPRESS.COM AND HOW to PUBLISH YOUR BLOG on WORDPRESS.COM**
+# HOW to CREATE WEBSITE ON WORDPRESS.COM AND HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
+
+# Table of content
+
+[HOW to Build AN ACCOUNT for WEBSITE ON WORDPRESS.COM](#HOW-to-Build-AN-ACCOUNT-for-WEBSITE-ON-WORDPRESS.COM)
+
+[HOW to CREAT and PUBLISH A BLOG ON WORDPRESS.COM](#How-to-CREAT-and-PUBLISH-A-BLOG-ON-WORDPRESS.COM)
+
+[How to upload an image to a blog?](#How-to-upload-an-image-to-a-blog?)
+
+[How to upload a video to create a free blog on WordPress?](#How-to-upload-a-video-to-create-a-free-blog-on-WordPress?)
+
+
+
+
+
+
+
+
+
+
 
 
 ## HOW to Build AN ACCOUNT for WEBSITE ON WORDPRESS.COM(Step-by-step guide):
@@ -9,13 +29,13 @@
 ## 2.After searching, the following page will display:
 ![Displying page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(4).png)
 
-##  3. Click on 'Start your website and after clicking 'Create a site page' will show. Here you have to log in and for it enter your 
+##  3. Sound on 'Start your website' and after clicking 'Create a site page' will display. Here you have to log in and for it enter your 
 
 ### **1. Email- ID**
 ### **2. User name**
 ### **3. Password**
 
-## And click on 'Create your account.'
+## And tick on 'Create your account.'
       ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
 
   ## 4. Construct a free domain and select a 'Free' plan:
@@ -30,7 +50,7 @@
 ## 7. Suggest a title to the site: Tick on continue-Save setting-Return to the checklist
 ![Return to checklist ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002312.png)
 
-## 8.Click on create a site menu 
+## 8. Click on create a site menu:
 ![Create a site menu](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_145143%5B1%5D.png)
 
 ## 9.To create pages, go to the Dashboard-click on site-page
@@ -39,33 +59,33 @@
 ## 10. Clik on 'Add new page'
 ![Add new page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151608%5B1%5D.png)
 
-## 11. Select any premade layout from the About section and snap-on publishing to create the About page.
+## 11. Select any premade layout from the about section and snap-on publishing to create the about page.
 ###     Note: You can create your own layout too.
 ![About page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151726%5B1%5D.png)
 
-## 12.Again click on 'Add a new page-Select any page from the Service section to create a Service Page and click on Publish. 
+## 12.Again catch-on 'Add a new page-Select any page from the Service section to create a Service Page and click on Publish. 
 ![Service page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_155121%5B1%5D.png)
 
 ## 13. Same procedure: Add a new page - Select any Portfolio page from a portfolio section to create a Portfolio Page and click on publish:
 ![Portfolio page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163053%5B1%5D.png)
 
-## 14. Add a new page - Select any page from the blog section to create a Blog Page and publish:
+## 14. Add a new page - Pick any page from the blog section to create a Blog Page and publish:
 ![Blog page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
 
 ## 15. Add a new page - Select any page from the contact section to create a Contact Page and click on publish:
 ![contact Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163153%5B1%5D.png)
 
-## 16. Add a new page - Select any page from the home page section to create a Home page and click on publish. You can default home page too.
+## 16. Add a new page - Decide any page from the home page section to create a Home page and click on publish. You can use the default home page too.
 ![Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_163354%5B1%5D.png)
 
-## 17 After creating all pages move on to the WordPress logo which is left side of the page. You'll see the following page on which all pages are displayed. 
+## 17 After building all pages to design a website through WordPress move on to the WordPress logo which is left side of the sheet. You'll see the following page on which all pages are displayed. 
 
 ![Displaying menus](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_173952%5B1%5D.png)
 
-## 18. To arrange menus click on Page - Design - Customize in the menu bar : 
+## 18. To arrange menus click on Page - Design - Customize in dashboard : 
 ![Design- customize](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_174228%5B1%5D.png)
 
-## 19. After clicking on customizing, the following page will display and it'll ask you to verify your Email ID before launching a site. So click on 'Resend Verification Email 
+## 19. After ticking on customizing, the following page will display and it'll ask you to verify your Email ID before launching a site. So click on 'Resend Verification Email 
 ![customized page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_175744%5B1%5D.png)
 
 ## 20. Go to Email and 'Clik here to confirm now'
@@ -74,10 +94,10 @@
 ## 21. After confirming the email id 'My Home' page will appear:
 ![My Home Page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182606%5B1%5D.png)
 
-## 22. But before that refresh the page 'Customizer- ECT WordPress Demo' which is displaying on the search bar and you can see the following page. This page will ask you to launch your website; so click on 'Launch site'
+## 22. But before that refresh the surface 'Customizer- ECT WordPress Demo' which is displaying on the search bar and you can see the following page. This page will ask you to launch your website; so click on 'Launch site'
 ![Page after refreshing](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_182706%5B1%5D.png)
 
-## 23. OR you can go on the Previous 'MY Home' page there's an option 'Launch your website.'
+## 23. OR you can go on the Previous 'MY Home' folio there's an option 'Launch your website.'
 ![My Home- Launch your site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192400%5B1%5D.png)
 
 ##  24. Click on 'Launch site':
@@ -86,19 +106,19 @@
 ## 25. Then 'Give your site an address' page will open. Don't enter an address that is already given. Just click on 'Skip Purchase.'
 ![Skip Purchase](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192555%5B1%5D.png)
 
-## 26. 'Pick a plan' will display. Click on 'Continue with the free site' as it a free account :
+## 26. 'Pick a plan' will display.' Click on 'Continue with the free site' as it an open account :
 ![Continue with a free site.](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_192620%5B1%5D.png)
 
-## 27. once you click on the above option you will see the pages 'Your site has been launched.'
+## 27. Once you agree on the above option you will see the verso 'Your site has been launched.'
 ![Site launch processing page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223336%5B1%5D.png)
 
 ![You launched your site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_223348%5B1%5D.png)
 
  
- ##  How to CREAT A BLOG ON WORDPRESS.COM(Step-by-step guide):
+ ##  How to CREAT and PUBLISH A BLOG ON WORDPRESS.COM(Step-by-step guide):
 
 
-## 1. Go to Dashboard- click on Posts:
+## 1. To make a blog website in WordPress go to Dashboard- click on Posts:
 ![Posts](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_232043%5B1%5D.png)
 
 ## 2.When you click on 'Add a new post', a blank page will appear as 'Add Title.'
@@ -166,18 +186,19 @@
 ## Go to My Site - Desing - Themes ( Here you'll have different themes):
 ![Design-Themes](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_184613%5B1%5D.png)
 
-## 12. How import and export content/
+## 12. How import and export content?
 ## Go on Dashboard- Tools- Import 
 ![Import/ export content image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_185836%5B1%5D.png)
 
-## 13. How to add an image to a blog?
+## 13. How to upload an image to a blog?
 ## 1) Click on the plus (+) sign to the left side -go on the image option - click on upload - gallery:
 ![Upload an image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_191020%5B1%5D.png)
 
 ## 2) Choose an image you want to upload and it will be uploaded: 
 ![Uploaded image](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210707_192552%5B1%5D.png)
 
-## 14. How to upload a video to a blog?
+## 14. How to upload a video to create a free blog on WordPress?
+
 ## 1) Go to the plus (+) - click on the video - there are three option:
 ### **a) Upload**
 ### **b) Media library**
