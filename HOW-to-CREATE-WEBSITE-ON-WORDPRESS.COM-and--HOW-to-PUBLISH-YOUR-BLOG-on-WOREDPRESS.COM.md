@@ -1,9 +1,9 @@
-                                #  HOW to CREATE WEBSITE ON WORDPRESS.COM AND HOW to PUBLISH YOUR BLOG on WORDPRESS.COM
+# ** HOW to CREATE WEBSITE ON WORDPRESS.COM AND HOW to PUBLISH YOUR BLOG on WORDPRESS.COM**
 
 
-## HOW to CREATE AN ACCOUNT ON WORDPRESS.COM(Step-by-step guide):
+## HOW to Build AN ACCOUNT for WEBSITE ON WORDPRESS.COM(Step-by-step guide):
 
-##  1. Search on Google as www.wordpress.com
+##  1. Search on Google as www.wordpress.com to generate an account.
   ![Google search/ WordPress.com](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot%20(3).png)
 
 ## 2.After searching, the following page will display:
@@ -18,32 +18,32 @@
 ## And click on 'Create your account.'
       ![Create your account page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_181921%5B1%5D.png)
 
-  ## 4. Create a free domain and select a 'Free' plan:
+  ## 4. Construct a free domain and select a 'Free' plan:
    ![Create domain and select a free plan](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210705_182043%5B1%5D.png)
 
   ## 5. Click on 'Continue with your free site'
    ![Continue with your new site](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210704_161233%5B1%5D.png)
 
- ## 6. Click on 'START' to give a name to your site:
+ ## 6. Bang on 'START' to give a name to your site:
 ![Site set up page/ suggest your site a name](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002203.png)
 
-## 7. Suggest a title to the site,- 'Click on, continue'-Save setting- Return to the checklist
+## 7. Suggest a title to the site: Tick on continue-Save setting-Return to the checklist
 ![Return to checklist ](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_002312.png)
 
-## 8.Clik on create a site menu 
+## 8.Click on create a site menu 
 ![Create a site menu](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_145143%5B1%5D.png)
 
-## 9. To create pages, Go to the menu bar- click on site- page
+## 9.To create pages, go to the Dashboard-click on site-page
 ![Menu-site-page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_145322%5B1%5D.png)
 
 ## 10. Clik on 'Add new page'
 ![Add new page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151608%5B1%5D.png)
 
-## 11. Select any premade layout from the About section and click on publish to create the About page.
+## 11. Select any premade layout from the About section and snap-on publishing to create the About page.
 ###     Note: You can create your own layout too.
 ![About page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_151726%5B1%5D.png)
 
-## 12.Again click on 'Add a new page'- Select any page from the Service section to create a Service Page and click on Publish. 
+## 12.Again click on 'Add a new page-Select any page from the Service section to create a Service Page and click on Publish. 
 ![Service page](https://github.com/dhanu-87/How-to-Publish-Your-Free-Blog-on-WordPress.com/blob/main/Screenshot_20210706_155121%5B1%5D.png)
 
 ## 13. Same procedure: Add a new page - Select any Portfolio page from a portfolio section to create a Portfolio Page and click on publish:
